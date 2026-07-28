@@ -1,0 +1,15 @@
+{
+  "venvPath": ".",
+  "venv": ".venv",
+  "include": [
+    "api",
+    "data",
+    "database",
+    "ml",
+    "nlq"
+  ],
+  "extraPaths": [
+    "c:/usmaan/Medrisk_AI/.venv/Lib/site-packages",
+    "C:/Users/jaffa/AppData/Local/Programs/Python/Python310/Lib/site-packages"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "logistic_regression": {
+    "auc_roc": 0.8798,
+    "avg_precision": 0.615,
+    "brier_score": 0.0771,
+    "precision_pos": 0.634,
+    "recall_pos": 0.434,
+    "f1_pos": 0.515
+  },
+  "xgboost": {
+    "auc_roc": 0.8513,
+    "avg_precision": 0.5672,
+    "brier_score": 0.1132,
+    "precision_pos": 0.442,
+    "recall_pos": 0.676,
+    "f1_pos": 0.535
+  },
+  "primary_model_used_for_shap": "lr"
+}
